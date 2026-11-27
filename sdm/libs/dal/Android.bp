@@ -7,6 +7,7 @@ cc_library_shared {
     vendor: true,
     header_libs: [
         "qti_display_kernel_headers",
+        "device_kernel_headers",
     ],
     cflags: [
         "-fno-operator-names",
